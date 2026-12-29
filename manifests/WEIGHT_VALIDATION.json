@@ -1,0 +1,71 @@
+﻿{
+    "created_at":  "2026-07-27T19:11:11.0079556+08:00",
+    "status":  "validated",
+    "artifacts":  9,
+    "all_manifest_hashes_match":  true,
+    "checks":  [
+                   {
+                       "dataset":  "vqarad",
+                       "fold":  0,
+                       "expected_sha256":  "f9ae34c9ff9fd7ce63f16692a501aac3fb1e7955af00c968bed16e75fb54bd84",
+                       "observed_sha256":  "f9ae34c9ff9fd7ce63f16692a501aac3fb1e7955af00c968bed16e75fb54bd84",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "vqarad",
+                       "fold":  1,
+                       "expected_sha256":  "ef68495100541fe306eb68605f4c0139c7fb4afba43b2c4f0d9fbad9670efc1b",
+                       "observed_sha256":  "ef68495100541fe306eb68605f4c0139c7fb4afba43b2c4f0d9fbad9670efc1b",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "vqarad",
+                       "fold":  2,
+                       "expected_sha256":  "dc038a9830633280b5ec8d5e253acc607e53be591f63e3d488ccdf366e4a06da",
+                       "observed_sha256":  "dc038a9830633280b5ec8d5e253acc607e53be591f63e3d488ccdf366e4a06da",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "slake",
+                       "fold":  0,
+                       "expected_sha256":  "2d860056ebbe5dd9ace2adf47d6fa33dd4f83288ad81697d5c6dd92a3b4e736f",
+                       "observed_sha256":  "2d860056ebbe5dd9ace2adf47d6fa33dd4f83288ad81697d5c6dd92a3b4e736f",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "slake",
+                       "fold":  1,
+                       "expected_sha256":  "11f52fdd8e006d48e28738f3f5815ed3a7241ad064b474e574ba147e46684b24",
+                       "observed_sha256":  "11f52fdd8e006d48e28738f3f5815ed3a7241ad064b474e574ba147e46684b24",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "slake",
+                       "fold":  2,
+                       "expected_sha256":  "f83de1bc57a387388348a6bd7e5f05784834c7c0cf70aea53d79a7482083022d",
+                       "observed_sha256":  "f83de1bc57a387388348a6bd7e5f05784834c7c0cf70aea53d79a7482083022d",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "pathvqa",
+                       "fold":  0,
+                       "expected_sha256":  "e1b23162fe8e29003e7d9a0234e1d9edbf672b03e29d8bf9cae4081f91ce7c1c",
+                       "observed_sha256":  "e1b23162fe8e29003e7d9a0234e1d9edbf672b03e29d8bf9cae4081f91ce7c1c",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "pathvqa",
+                       "fold":  1,
+                       "expected_sha256":  "e2a32ca4c2a3059c6368a34b539baa794da11f09e1e7627f79d7f81dc537f415",
+                       "observed_sha256":  "e2a32ca4c2a3059c6368a34b539baa794da11f09e1e7627f79d7f81dc537f415",
+                       "match":  true
+                   },
+                   {
+                       "dataset":  "pathvqa",
+                       "fold":  2,
+                       "expected_sha256":  "1d1351aeef17c048d5f34eccaa7669fa22485c2e822c4e6e876bbdc2a674e186",
+                       "observed_sha256":  "1d1351aeef17c048d5f34eccaa7669fa22485c2e822c4e6e876bbdc2a674e186",
+                       "match":  true
+                   }
+               ]
+}

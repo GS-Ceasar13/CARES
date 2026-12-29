@@ -1,0 +1,477 @@
+{
+  "datasets": {
+    "pathvqa": {
+      "open_prefixes": [
+        "how",
+        "what",
+        "when",
+        "where",
+        "why"
+      ],
+      "prefixes": {
+        "acute": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "are": {
+          "open": 1,
+          "open_purity": 0.00196078431372549,
+          "support": 510
+        },
+        "can": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 3
+        },
+        "did": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 29
+        },
+        "do": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 233
+        },
+        "does": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 3758
+        },
+        "had": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 3
+        },
+        "has": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 18
+        },
+        "have": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 12
+        },
+        "how": {
+          "open": 427,
+          "open_purity": 1.0,
+          "support": 427
+        },
+        "impaired": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "infiltration": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "is": {
+          "open": 1,
+          "open_purity": 0.00019372336303758234,
+          "support": 5162
+        },
+        "one": {
+          "open": 2,
+          "open_purity": 1.0,
+          "support": 2
+        },
+        "sectioned": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "the": {
+          "open": 4,
+          "open_purity": 1.0,
+          "support": 4
+        },
+        "there": {
+          "open": 3,
+          "open_purity": 1.0,
+          "support": 3
+        },
+        "two": {
+          "open": 2,
+          "open_purity": 1.0,
+          "support": 2
+        },
+        "was": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 17
+        },
+        "were": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 4
+        },
+        "what": {
+          "open": 8036,
+          "open_purity": 0.9995024875621891,
+          "support": 8040
+        },
+        "when": {
+          "open": 30,
+          "open_purity": 1.0,
+          "support": 30
+        },
+        "where": {
+          "open": 1315,
+          "open_purity": 1.0,
+          "support": 1315
+        },
+        "who": {
+          "open": 2,
+          "open_purity": 1.0,
+          "support": 2
+        },
+        "whose": {
+          "open": 5,
+          "open_purity": 1.0,
+          "support": 5
+        },
+        "why": {
+          "open": 71,
+          "open_purity": 1.0,
+          "support": 71
+        }
+      },
+      "rows": 19654,
+      "source_sha256": {
+        "oof_records": "d24e3fb13a8517d355541d6e1037c6fb3e51e6854fff14787423a324487a63d3",
+        "train_inputs": "5cc7eb1aeb815938836460b0225d2d50165ed8670d3da68ff542bc118616d933"
+      },
+      "span_dataset_enabled": true,
+      "verbosity": {
+        "contained_non_em": 384,
+        "mean_surplus_tokens": 4.755208333333333,
+        "open_rows": 9903,
+        "wrong_open_em": 7964
+      }
+    },
+    "slake": {
+      "open_prefixes": [
+        "how",
+        "in",
+        "what",
+        "where"
+      ],
+      "prefixes": {
+        "are": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 119
+        },
+        "can": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 67
+        },
+        "do": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 88
+        },
+        "does": {
+          "open": 1,
+          "open_purity": 0.0011049723756906078,
+          "support": 905
+        },
+        "how": {
+          "open": 342,
+          "open_purity": 1.0,
+          "support": 342
+        },
+        "in": {
+          "open": 27,
+          "open_purity": 1.0,
+          "support": 27
+        },
+        "is": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 520
+        },
+        "what": {
+          "open": 1640,
+          "open_purity": 1.0,
+          "support": 1640
+        },
+        "where": {
+          "open": 389,
+          "open_purity": 0.9923469387755102,
+          "support": 392
+        },
+        "which": {
+          "open": 577,
+          "open_purity": 0.7045177045177046,
+          "support": 819
+        }
+      },
+      "rows": 4919,
+      "source_sha256": {
+        "oof_records": "947a8cbea65773c84534f542129595cda27517655687b0ba41436a6933e44ac7",
+        "train_inputs": "ed7e7afc5a52d248bd5567eae36d904f43424bc382c8c95b3201cae9094e70fb"
+      },
+      "span_dataset_enabled": false,
+      "verbosity": {
+        "contained_non_em": 80,
+        "mean_surplus_tokens": 1.2875,
+        "open_rows": 2976,
+        "wrong_open_em": 852
+      }
+    },
+    "vqarad": {
+      "open_prefixes": [
+        "how",
+        "in",
+        "the",
+        "what",
+        "where",
+        "which"
+      ],
+      "prefixes": {
+        "about": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "any": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 4
+        },
+        "anything": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 1
+        },
+        "approximately": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "are": {
+          "open": 9,
+          "open_purity": 0.06040268456375839,
+          "support": 149
+        },
+        "at": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "besides": {
+          "open": 1,
+          "open_purity": 0.5,
+          "support": 2
+        },
+        "blunting": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "brain": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "can": {
+          "open": 1,
+          "open_purity": 0.02857142857142857,
+          "support": 35
+        },
+        "describe": {
+          "open": 7,
+          "open_purity": 1.0,
+          "support": 7
+        },
+        "did": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 6
+        },
+        "do": {
+          "open": 4,
+          "open_purity": 0.15384615384615385,
+          "support": 26
+        },
+        "doe": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 1
+        },
+        "does": {
+          "open": 3,
+          "open_purity": 0.04918032786885246,
+          "support": 61
+        },
+        "free": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "from": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "has": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 4
+        },
+        "have": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 1
+        },
+        "how": {
+          "open": 62,
+          "open_purity": 1.0,
+          "support": 62
+        },
+        "if": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "imaging": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "in": {
+          "open": 26,
+          "open_purity": 1.0,
+          "support": 26
+        },
+        "is": {
+          "open": 67,
+          "open_purity": 0.09423347398030943,
+          "support": 711
+        },
+        "location": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "mri": {
+          "open": 2,
+          "open_purity": 1.0,
+          "support": 2
+        },
+        "name": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "notice": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 1
+        },
+        "on": {
+          "open": 5,
+          "open_purity": 1.0,
+          "support": 5
+        },
+        "pathology": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "please": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "the": {
+          "open": 25,
+          "open_purity": 1.0,
+          "support": 25
+        },
+        "there": {
+          "open": 3,
+          "open_purity": 1.0,
+          "support": 3
+        },
+        "this": {
+          "open": 3,
+          "open_purity": 1.0,
+          "support": 3
+        },
+        "to": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "was": {
+          "open": 7,
+          "open_purity": 0.25925925925925924,
+          "support": 27
+        },
+        "we": {
+          "open": 1,
+          "open_purity": 1.0,
+          "support": 1
+        },
+        "what": {
+          "open": 420,
+          "open_purity": 1.0,
+          "support": 420
+        },
+        "where": {
+          "open": 114,
+          "open_purity": 1.0,
+          "support": 114
+        },
+        "which": {
+          "open": 67,
+          "open_purity": 1.0,
+          "support": 67
+        },
+        "why": {
+          "open": 10,
+          "open_purity": 1.0,
+          "support": 10
+        },
+        "will": {
+          "open": 0,
+          "open_purity": 0.0,
+          "support": 1
+        },
+        "would": {
+          "open": 2,
+          "open_purity": 0.5,
+          "support": 4
+        }
+      },
+      "rows": 1793,
+      "source_sha256": {
+        "oof_records": "3b3293b5d50c07b91a1060f8079a5ea3e1f6d5f614f1a24efca5158d1a9f5bf7",
+        "train_inputs": "1254d4e3a3bb2107139a894c317d8bd3e0208dac34cfce31d388b0fbe850b8a1"
+      },
+      "span_dataset_enabled": false,
+      "verbosity": {
+        "contained_non_em": 28,
+        "mean_surplus_tokens": 1.5,
+        "open_rows": 853,
+        "wrong_open_em": 692
+      }
+    }
+  },
+  "protocol_class": "post_hoc_exploratory",
+  "reason": "V4 official-test feedback motivated the mechanism; all router parameters are fitted only from official-train inputs and immutable V3 train OOF records.",
+  "test_labels_used_for_fit": false,
+  "thresholds": {
+    "min_contained_non_em": 25,
+    "min_mean_surplus_tokens": 3.0,
+    "min_prefix_open_purity": 0.95,
+    "min_prefix_support": 20
+  }
+}

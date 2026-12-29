@@ -1,0 +1,4622 @@
+{
+  "pathvqa|CARES-minus-Always-Inject|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.00030543677458766036,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -9.92950054612253e-05,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Always-Inject|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Always-Inject|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.00030543677458766036,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": -9.92950054612253e-05,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Always-Inject|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.00030543677458766036,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": -9.92950054612253e-05,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Always-Inject|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      5.735507136485245e-05,
+      0.0006345544220586265
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.00031112435044517263,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.031948402579871006,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Always-Inject|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.0,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Base|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.20550338210322155,
+      0.23991908660109715
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.22242081223314428,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Base|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.9941056666861632,
+      0.997498098546578
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.9959289047760894,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Base|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.19311939650166227,
+      0.22906405198573682
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.2109025915996422,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Base|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.19311939650166227,
+      0.22906405198573682
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.2109025915996422,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Base|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.20078304369062547,
+      0.23823473981955065
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.2192796947308103,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Base|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.007433791798937035,
+      0.01609607365455833
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.011518220633502137,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Blind|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.20428860629629492,
+      0.23862428788520013
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.2212292721676096,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Blind|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.2136649934407987,
+      0.2505415173999244
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.2317545427464994,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Blind|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.2136649934407987,
+      0.2505415173999244
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.2317545427464994,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Blind|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23992547464626005,
+      0.2787734054272442
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.25901877449315136,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Blind|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.014462187405845131,
+      -0.006800663569673144
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.01052527057888988,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CARES-gated-selected-set-Top1|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0018231679102720044,
+      0.003296424863965117
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.0007943600436898023,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5937703114844258,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CARES-gated-selected-set-Top1|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.0,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CARES-gated-selected-set-Top1|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0017324488286014274,
+      0.003408321417039531
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.0008936550491510277,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5459227038648068,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CARES-gated-selected-set-Top1|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0017324488286014274,
+      0.003408321417039531
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.0008936550491510277,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5459227038648068,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CARES-gated-selected-set-Top1|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0031871053227884956,
+      0.0026552822463819493
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": -0.00024849821445309275,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.8696065196740163,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CARES-gated-selected-set-Top1|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.00030674846625766873,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -9.929500546122531e-05,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CRAG|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.20550338210322155,
+      0.23991908660109715
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.22242081223314428,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CRAG|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.9941056666861632,
+      0.997498098546578
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.9959289047760894,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CRAG|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.19311939650166227,
+      0.22906405198573682
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.2109025915996422,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CRAG|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.19311939650166227,
+      0.22906405198573682
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.2109025915996422,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CRAG|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.20078304369062547,
+      0.23823473981955065
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.2192796947308103,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-CRAG|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.007433791798937035,
+      0.01609607365455833
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.011518220633502137,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-FactMM-RAG-adapted|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.07534174596476802,
+      0.10601977308019983
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.09045774997517629,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-FactMM-RAG-adapted|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-FactMM-RAG-adapted|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.07441080701487184,
+      0.10578371250936806
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.08996127494787018,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-FactMM-RAG-adapted|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.07441080701487184,
+      0.10578371250936806
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.08996127494787018,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-FactMM-RAG-adapted|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.07822876227624889,
+      0.11081416144001037
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.09451246555115957,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-FactMM-RAG-adapted|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0018881443346510408,
+      0.003013305386043979
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.0004964750273061261,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.7517624118794061,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-GSCo-RAD|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11449089207734772,
+      0.1483922767118839
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.13126799721974003,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-GSCo-RAD|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-GSCo-RAD|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11229807032157066,
+      0.14676428934343705
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.1292820971105155,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-GSCo-RAD|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11229807032157066,
+      0.14676428934343705
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.1292820971105155,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-GSCo-RAD|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.1140205308765299,
+      0.14955352905722372
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.13171855196544144,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-GSCo-RAD|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0014005602240896359,
+      0.005738451334239194
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.0019859001092245063,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.3071346432678366,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MIRA-adapted|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11154567548802895,
+      0.14350085691007405
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.1273954920067523,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MIRA-adapted|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MIRA-adapted|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11213804343075091,
+      0.14456778425873404
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.12838844206136454,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MIRA-adapted|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11213804343075091,
+      0.14456778425873404
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.12838844206136454,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MIRA-adapted|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.1238576242590107,
+      0.1589282217209335
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.1412938876341902,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MIRA-adapted|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.003438474944241837,
+      0.0015183838356630406
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.000992950054612253,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.4888255587220639,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MMed-RAG|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.12025985187416152,
+      0.15452349483462172
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.1372256975474136,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MMed-RAG|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MMed-RAG|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11840808015545409,
+      0.15361696125194355
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.13583556747095638,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MMed-RAG|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11840808015545409,
+      0.15361696125194355
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.13583556747095638,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MMed-RAG|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11371004257669624,
+      0.15045132918097107
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.13198285582079292,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MMed-RAG|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.001287804535873793,
+      0.004187873431222451
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.001390130076457154,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.3567821608919554,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MOTOR|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.03926325418000288,
+      0.07282175791387023
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.055903088074669725,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MOTOR|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MOTOR|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.03895699023499282,
+      0.07285716351953657
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.05570449806374729,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MOTOR|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.03895699023499282,
+      0.07285716351953657
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.05570449806374729,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MOTOR|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.03371123708698944,
+      0.06950331938249973
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.05162014353225409,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-MOTOR|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0026627795124105087,
+      0.0030680918448139347
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.00019859001092245024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.9456027198640068,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Naive-K3|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.04038297024236828,
+      0.07416522751234768
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.05709462814020442,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Naive-K3|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Naive-K3|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.04012517691825796,
+      0.07456081352208573
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.057193923145665654,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Naive-K3|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.04012517691825796,
+      0.07456081352208573
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.057193923145665654,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Naive-K3|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.03595364965632498,
+      0.07194990759150846
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.05396150686557455,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Naive-K3|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.002898594207246812,
+      0.002685785486176992
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -9.929500546122554e-05,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-RULE|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.005733660146807964,
+      0.038684471428471194
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.02224208122331451,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.6299685015749212,
+    "p_value": 0.00839958002099895,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-RULE|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-RULE|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.0034002589122749233,
+      0.03709042338110575
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.020256181114089996,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.01894905254737263,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-RULE|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.0034002589122749233,
+      0.03709042338110575
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.020256181114089996,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.01894905254737263,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-RULE|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.00036198234847471003,
+      0.036464710817627866
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.0183285699815206,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.04884755762211889,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-RULE|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0009956192751891678,
+      0.0052540012467448315
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.0019859001092245063,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.23748812559372032,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Selected-set-Top1|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0019295890487895852,
+      0.0032128514056224905
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.0006950650382285771,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.6512174391280436,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Selected-set-Top1|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.005894333313836736,
+      -0.0025019014534220178
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.00407109522391024,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Selected-set-Top1|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0018495984614434824,
+      0.0033182754091377023
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.0007943600436898025,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.600069996500175,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Selected-set-Top1|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0018495984614434824,
+      0.0033182754091377023
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.0007943600436898025,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.600069996500175,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Selected-set-Top1|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.002891269189645867,
+      0.0030082287498759564
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 9.572447114582199e-05,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.9480525973701315,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "pathvqa|CARES-minus-Selected-set-Top1|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.00030674846625766873,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "pathvqa",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -9.929500546122531e-05,
+    "holm_family_size": 231,
+    "n_clusters": 849,
+    "n_qids": 3357,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Always-Inject|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.06144399505842436,
+      -0.037726098191214474
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -0.04909560723514208,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Always-Inject|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Always-Inject|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.051556916794282794,
+      -0.026858456362871794
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": -0.03875968992248062,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Always-Inject|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.051556916794282794,
+      -0.026858456362871794
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": -0.03875968992248062,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Always-Inject|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.05747539435470713,
+      -0.03249535602354637
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": -0.044568311390016796,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Always-Inject|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.015748031496062992,
+      -0.005500467587988192
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.010335917312661496,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Base|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.26105700538701165,
+      0.32599596082554094
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.2940568475452195,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Base|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.8388798850272032,
+      0.8843017329255859
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.8620155038759707,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Base|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23476955016374648,
+      0.30439601475125166
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.2702842377260981,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Base|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23476955016374648,
+      0.30439601475125166
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.2702842377260981,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Base|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.2447462651683917,
+      0.32265372503485296
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.28458697346294237,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Base|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.01524390243902439,
+      0.03333333333333333
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.02377260981912145,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Blind|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.2299612171211453,
+      0.29783089224618464
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.2645994832041343,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Blind|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.4920367692055674,
+      0.5504117909514087
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.521447028423773,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Blind|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.4920367692055674,
+      0.5504117909514087
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.521447028423773,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Blind|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.5224693303886068,
+      0.5911064304767907
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.5566073992042985,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Blind|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.293651100316479,
+      -0.2220535384119851
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.25684754521963815,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CARES-gated-selected-set-Top1|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.02682595336432353,
+      0.002994349646571491
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -0.011886304909560727,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.14069296535173242,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CARES-gated-selected-set-Top1|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.0,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CARES-gated-selected-set-Top1|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.019636739206848528,
+      0.016161616161616158
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": -0.002067183462532301,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.8703564821758912,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CARES-gated-selected-set-Top1|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.019636739206848528,
+      0.01616161616161616
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": -0.002067183462532298,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.8703564821758912,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CARES-gated-selected-set-Top1|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.02177321129413485,
+      0.006706479644672186
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": -0.007343013001927729,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.3207839608019599,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CARES-gated-selected-set-Top1|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.019853877774917254,
+      -0.0010787050833633988
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.009819121447028423,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.04779761011949402,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CRAG|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.26105700538701165,
+      0.32599596082554094
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.2940568475452195,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CRAG|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.8388798850272032,
+      0.8843017329255859
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.8620155038759707,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CRAG|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23476955016374648,
+      0.30439601475125166
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.2702842377260981,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CRAG|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23476955016374648,
+      0.30439601475125166
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.2702842377260981,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CRAG|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.2447462651683917,
+      0.32265372503485296
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.28458697346294237,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-CRAG|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.01524390243902439,
+      0.03333333333333333
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.02377260981912145,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-FactMM-RAG-adapted|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.025228736641780127,
+      0.03825136612021855
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.007235142118863033,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.6797660116994151,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-FactMM-RAG-adapted|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-FactMM-RAG-adapted|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.02235772357723577,
+      0.0980392156862745
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.06098191214470279,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.2951852407379631,
+    "p_value": 0.00359982000899955,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-FactMM-RAG-adapted|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.02235772357723577,
+      0.0980392156862745
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.06098191214470279,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.2951852407379631,
+    "p_value": 0.00359982000899955,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-FactMM-RAG-adapted|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.02657042801032551,
+      0.09819599446792426
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.06262561010623026,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.11759412029398529,
+    "p_value": 0.001399930003499825,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-FactMM-RAG-adapted|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.07418546365914787,
+      -0.034336639709645476
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.05374677002583978,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-GSCo-RAD|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.1871520345560257,
+      0.2541152263374486
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.2211886304909561,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-GSCo-RAD|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-GSCo-RAD|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.25209578499160123,
+      0.3241737251211265
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.28888888888888875,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-GSCo-RAD|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.25209578499160123,
+      0.3241737251211265
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.28888888888888875,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-GSCo-RAD|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.26614744572178084,
+      0.3416181203354134
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.3042732045445224,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-GSCo-RAD|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.08881922675026122,
+      -0.04724399000284202
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.0677002583979328,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MIRA-adapted|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.13673772861920935,
+      0.20505054257283076
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.17157622739018094,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MIRA-adapted|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MIRA-adapted|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.21030330989739046,
+      0.29393950584127837
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.2532299741602066,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MIRA-adapted|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.21030330989739046,
+      0.29393950584127837
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.2532299741602066,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MIRA-adapted|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23285831383385677,
+      0.31601192872041417
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.2752335835281572,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MIRA-adapted|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.10653424074606828,
+      -0.05808418235101201
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.08165374677002582,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MMed-RAG|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.0175431612470667,
+      0.07764012067998147
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.04806201550387598,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.30398480075996204,
+    "p_value": 0.003799810009499525,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MMed-RAG|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MMed-RAG|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.028282602813852805,
+      0.09337398027280504
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.06098191214470287,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.0687965601719914,
+    "p_value": 0.0007999600019999,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MMed-RAG|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.028282602813852805,
+      0.09337398027280504
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.06098191214470287,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.0687965601719914,
+    "p_value": 0.0007999600019999,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MMed-RAG|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.05189657728200868,
+      0.11771570677937161
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.08423752102046679,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MMed-RAG|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.024851431658562937,
+      -0.0014227204654530085
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.01291989664082687,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.04574771261436928,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MOTOR|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.16226023846552617,
+      0.23181586270871982
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.19793281653746778,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MOTOR|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MOTOR|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.21833833878577297,
+      0.2983196105582783
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.25943152454780366,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MOTOR|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.21833833878577297,
+      0.2983196105582783
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.25943152454780366,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MOTOR|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23768539417230655,
+      0.3213594887726533
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.2801136130593494,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-MOTOR|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.08180917405764968,
+      -0.04132669569789547
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.06149870801033591,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Naive-K3|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.16415359472132696,
+      0.23278850916295193
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.199483204134367,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Naive-K3|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Naive-K3|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.22222222222222224,
+      0.3041036866359445
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.2640826873385012,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Naive-K3|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.22222222222222224,
+      0.3041036866359445
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.2640826873385012,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Naive-K3|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.23961852234395742,
+      0.3240373227789017
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.2828526311472047,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Naive-K3|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.08649181328720519,
+      -0.043454345434543455
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.06459948320413436,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-RULE|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.12630397263124146,
+      0.1963605149841998
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.1622739018087855,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-RULE|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-RULE|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.1772398671039154,
+      0.2564111261872456
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.21757105943152452,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-RULE|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.1772398671039154,
+      0.2564111261872456
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.21757105943152452,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-RULE|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.18913477778677612,
+      0.2632368992287386
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.22688363889914281,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-RULE|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.07481966470798847,
+      -0.03633465994247987
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.05529715762273903,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Selected-set-Top1|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0782789009849663,
+      -0.04082687338501292
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -0.05943152454780361,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Selected-set-Top1|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16112011497279694,
+      -0.11569826707441387
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.13798449612403102,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Selected-set-Top1|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.060606060606060594,
+      -0.01766363474228645
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": -0.039276485788113664,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.044497775111244434,
+    "p_value": 0.0004999750012499375,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Selected-set-Top1|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.060606060606060594,
+      -0.017663634742286445
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": -0.039276485788113664,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.044497775111244434,
+    "p_value": 0.0004999750012499375,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Selected-set-Top1|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0685497127772086,
+      -0.0304425619619026
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": -0.04917804848037405,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "slake|CARES-minus-Selected-set-Top1|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.031186472919039452,
+      -0.010198604401502952
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "slake",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.020155038759689922,
+    "holm_family_size": 231,
+    "n_clusters": 96,
+    "n_qids": 645,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.018999050047497624,
+    "p_value": 0.000199990000499975,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Always-Inject|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.06220095693779905,
+      -0.017825311942959002
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -0.03833333333333334,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.018999050047497624,
+    "p_value": 0.000199990000499975,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Always-Inject|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Always-Inject|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.02155887230514096,
+      0.04882154882154883
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.01333333333333334,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5311734413279336,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Always-Inject|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.02155887230514096,
+      0.04882154882154883
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.01333333333333334,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5311734413279336,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Always-Inject|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.03302199164922379,
+      0.05607722656068423
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.011555555555555562,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.6202189890505475,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Always-Inject|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.07928995222684544,
+      -0.027242772108843606
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Always-Inject",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.05166666666666666,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Base|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.014492753623188406,
+      0.05528455284552846
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.03333333333333333,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.04784760761961902,
+    "p_value": 0.0005499725013749313,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Base|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.18119658119658125,
+      0.2704089654729815
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.225,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Base|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.004901960784313725,
+      0.045813586097946286
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.019999999999999997,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.16994150292485377,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Base|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.004901960784313726,
+      0.045813586097946286
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.019999999999999997,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.16994150292485377,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Base|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.016980221058755098,
+      0.03172261396011392
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.00705555555555555,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5990200489975501,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Base|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.002920033486205143,
+      0.02749182597671234
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Base",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": 0.013333333333333332,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.06544672766361682,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Blind|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.004975124378109456,
+      0.04317789291882555
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.018333333333333333,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.18564071796410178,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Blind|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.10996518594483726,
+      0.23538704581358605
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.17,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Blind|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.10996518594483726,
+      0.23538704581358605
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.17,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Blind|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.1438105991205026,
+      0.2712685845552651
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.20536904761904762,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Blind|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.21305841924398622,
+      -0.09574422622294966
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Blind",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.15166666666666667,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CARES-gated-selected-set-Top1|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.005128205128205128,
+      0.030303030303030307
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.016666666666666666,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.01504924753762312,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CARES-gated-selected-set-Top1|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": 0.0,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 1.0,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CARES-gated-selected-set-Top1|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.01870748299319728,
+      0.06
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.03833333333333334,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.02324883755812209,
+    "p_value": 0.00024998750062496874,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CARES-gated-selected-set-Top1|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.01870748299319728,
+      0.06
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.03833333333333334,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.02324883755812209,
+    "p_value": 0.00024998750062496874,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CARES-gated-selected-set-Top1|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.00416666012299621,
+      0.04462458209743264
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.023215608465608474,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.025798710064496775,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CARES-gated-selected-set-Top1|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.04013961605584642,
+      -0.006633499170812603
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CARES-gated-selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.021666666666666664,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.016749162541872906,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CRAG|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.022569444444444448,
+      0.029051987767584095
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.0033333333333333314,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.9033548322583871,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CRAG|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.7575757575757575,
+      -0.6051779935275081
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.6849999999999998,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CRAG|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.00330074052181338,
+      0.0845528455284553
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.04,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.09544522773861307,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CRAG|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0033007405218133815,
+      0.0845528455284553
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.04,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.09544522773861307,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CRAG|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.006218236076561628,
+      0.1024830782630334
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.05449999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.031148442577871107,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-CRAG|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.07198846344398047,
+      -0.004950495049504951
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "CRAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.03666666666666667,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.04389780510974451,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-FactMM-RAG-adapted|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.017135160741240326,
+      0.03368794326241135
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.008333333333333333,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.6197690115494225,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-FactMM-RAG-adapted|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-FactMM-RAG-adapted|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.07198748043818466,
+      0.18122977346278316
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.12499999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-FactMM-RAG-adapted|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.07198748043818466,
+      0.18122977346278316
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.12499999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-FactMM-RAG-adapted|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.10965843336222451,
+      0.21900507390482632
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.1635555555555555,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-FactMM-RAG-adapted|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.16996699669966994,
+      -0.06806282722513089
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "FactMM-RAG-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.11666666666666665,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-GSCo-RAD|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.024691358024691353,
+      0.037216828478964396
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.00833333333333333,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.6945152742362882,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-GSCo-RAD|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-GSCo-RAD|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0032679738562091513,
+      0.09230769230769231
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.045,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.08089595520223988,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-GSCo-RAD|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0032679738562091535,
+      0.09230769230769231
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.045,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.08089595520223988,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-GSCo-RAD|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.023023572613124845,
+      0.11861111111111111
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.0709722222222222,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.33573321333933304,
+    "p_value": 0.004249787510624469,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-GSCo-RAD|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.07333333333333333,
+      -0.0035273368606701955
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "GSCo-RAD",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.03666666666666667,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.0495975201239938,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MIRA-adapted|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.025252525252525252,
+      0.031251222613458425
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.003333333333333331,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.9143542822858857,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MIRA-adapted|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MIRA-adapted|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.05061082024432811,
+      0.1527777777777778
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.09999999999999998,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.02324883755812209,
+    "p_value": 0.00024998750062496874,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MIRA-adapted|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.05061082024432811,
+      0.1527777777777778
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.09999999999999998,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.02324883755812209,
+    "p_value": 0.00024998750062496874,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MIRA-adapted|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.09056399505456109,
+      0.19504441085717664
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.14130555555555557,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MIRA-adapted|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.1447811447811448,
+      -0.05501618122977347
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MIRA-adapted",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.09666666666666668,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MMed-RAG|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.022569444444444448,
+      0.029051987767584095
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.0033333333333333314,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.9033548322583871,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MMed-RAG|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MMed-RAG|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.012759170653907491,
+      0.10824742268041235
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.06,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.021898905054747262,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MMed-RAG|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.012759170653907487,
+      0.10824742268041235
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.06,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.021898905054747262,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MMed-RAG|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.025762257724045286,
+      0.12753416603101955
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.0765,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.35878206089695514,
+    "p_value": 0.004599770011499425,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MMed-RAG|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.09621993127147767,
+      -0.020512820512820513
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MMed-RAG",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.05666666666666667,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.42177891105444726,
+    "p_value": 0.005549722513874306,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MOTOR|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.047619047619047616,
+      0.019900497512437804
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -0.011666666666666669,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5823208839558022,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MOTOR|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MOTOR|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.004854368932038837,
+      0.10394309592249544
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.05,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.08869556522173891,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MOTOR|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0048543689320388415,
+      0.10394309592249544
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.05,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.08869556522173891,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MOTOR|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.007573241249890896,
+      0.12638906163626312
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.06775,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.027948602569871507,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-MOTOR|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.10232558139534884,
+      -0.024432809773123912
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "MOTOR",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.06166666666666667,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.1991900404979751,
+    "p_value": 0.0023998800059997,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Naive-K3|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.047619047619047616,
+      0.019900497512437804
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -0.011666666666666669,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.5823208839558022,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Naive-K3|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Naive-K3|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.009010233059146104,
+      0.09803921568627451
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.045,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.12459377031148443,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Naive-K3|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.009010233059146108,
+      0.09803921568627451
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.045,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.12459377031148443,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Naive-K3|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.003388363557858374,
+      0.12037080712788258
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.06275000000000003,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.039948002599870004,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Naive-K3|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.0962566844919786,
+      -0.020202020202020204
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Naive-K3",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.05666666666666667,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.40037998100094996,
+    "p_value": 0.00519974001299935,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-RULE|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.05333333333333334,
+      0.01618122977346278
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": -0.016666666666666666,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.4216289185540723,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-RULE|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-RULE|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.019610257896261953,
+      0.08808290155440414
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.035,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.2423378831058447,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-RULE|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.019610257896261953,
+      0.08808290155440412
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.035,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.2423378831058447,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-RULE|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.009852478121559868,
+      0.10157623849705712
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.047333333333333345,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.10259487025648717,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-RULE|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.09045226130653267,
+      -0.01658374792703151
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "RULE",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.051666666666666666,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.6437678116094195,
+    "p_value": 0.008699565021748913,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Selected-set-Top1|correction": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.008210180623973726,
+      0.018612521150592216
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "correction",
+    "estimate": 0.0049999999999999975,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 1.0,
+    "p_value": 0.6355682215889206,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Selected-set-Top1|coverage": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.8188034188034186,
+      -0.7295910345270185
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "coverage",
+    "estimate": -0.7749999999999999,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Selected-set-Top1|net": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11458333333333333,
+      0.23211247195213158
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "net",
+    "estimate": 0.17166666666666672,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Selected-set-Top1|open_em": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.11458333333333333,
+      0.23211247195213158
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_em",
+    "estimate": 0.17166666666666672,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Selected-set-Top1|open_recall": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      0.10565608149203226,
+      0.23706883317299976
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "open_recall",
+    "estimate": 0.16956746031746028,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  },
+  "vqarad|CARES-minus-Selected-set-Top1|wrong_flip": {
+    "bootstrap_replicates": 20000,
+    "ci95": [
+      -0.22613065326633167,
+      -0.11168363074990843
+    ],
+    "ci_semantics": "marginal paired image-cluster percentile CI; not multiplicity adjusted",
+    "comparator": "Selected-set-Top1",
+    "dataset": "vqarad",
+    "direction": "CARES minus comparator; positive favors CARES for EM/Recall/Correction/Net, negative for Wrong-Flip; coverage is behavioral",
+    "endpoint": "wrong_flip",
+    "estimate": -0.1666666666666667,
+    "holm_family_size": 231,
+    "n_clusters": 120,
+    "n_qids": 200,
+    "null_assumption": "paired system-label exchangeability at image-cluster level",
+    "p_holm": 0.011549422528873556,
+    "p_value": 4.999750012499375e-05,
+    "test": "Monte Carlo paired image-cluster sign flip; plus-one correction"
+  }
+}

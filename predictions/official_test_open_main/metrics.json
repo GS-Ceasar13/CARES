@@ -1,0 +1,3053 @@
+{
+  "pathvqa": {
+    "Always-Inject": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.2225201072386059,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.2055703866170097,
+            0.24004441530069834
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.2225201072386059,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.007433791798937035,
+            0.01609607365455833
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.011518220633502134,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.011518220633502134,
+      "correction": 0.2225201072386059,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 10071,
+      "n_unique_qid": 3357,
+      "net": 0.21100188660510377,
+      "open_em": 0.2342369178830305,
+      "open_recall": 0.27389096127105794,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.22254117988170996,
+          "sample_sd": 0.0202293232255251
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.21102258273576893,
+          "sample_sd": 0.021242252716265994
+        },
+        "open_em": {
+          "macro_mean": 0.2342587207128526,
+          "sample_sd": 0.01926860254711575
+        },
+        "open_recall": {
+          "macro_mean": 0.273909176944948,
+          "sample_sd": 0.01573065692133425
+        },
+        "wrong_flip": {
+          "macro_mean": 0.011518597145941015,
+          "sample_sd": 0.0024280986898674267
+        }
+      },
+      "transitions": {
+        "00": 2532.0,
+        "01": 747.0,
+        "10": 38.666666666666664,
+        "11": 39.333333333333336
+      },
+      "wrong_flip": 0.011518220633502134
+    },
+    "Base": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.0,
+      "coverage": 0.0,
+      "kind": "reference",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": 0.0,
+      "open_em": 0.02323503127792672,
+      "open_recall": 0.05492239089069242,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "coverage": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "open_em": {
+          "macro_mean": 0.023236137977083626,
+          "sample_sd": 0.006259754455649123
+        },
+        "open_recall": {
+          "macro_mean": 0.054927893819151925,
+          "sample_sd": 0.00675813164598723
+        },
+        "wrong_flip": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "transitions": {
+        "00": 3279.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 78.0
+      },
+      "wrong_flip": 0.0
+    },
+    "Blind": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "not_applicable",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "not_applicable",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.0011915400655347036,
+      "coverage": null,
+      "kind": "image_ablation",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": -0.02085195114685731,
+      "open_em": 0.002383080131069407,
+      "open_recall": 0.015183311128351341,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.0011931401641007754,
+          "sample_sd": 0.001367699712825798
+        },
+        "coverage": null,
+        "net": {
+          "macro_mean": -0.02085092438125946,
+          "sample_sd": 0.00523186111930427
+        },
+        "open_em": {
+          "macro_mean": 0.0023852135958241697,
+          "sample_sd": 0.002065658046371672
+        },
+        "open_recall": {
+          "macro_mean": 0.015187776131033814,
+          "sample_sd": 0.0038092212505681238
+        },
+        "wrong_flip": {
+          "macro_mean": 0.022044064545360235,
+          "sample_sd": 0.004924610553222964
+        }
+      },
+      "transitions": {
+        "00": 3275.0,
+        "01": 4.0,
+        "10": 74.0,
+        "11": 4.0
+      },
+      "wrong_flip": 0.022043491212392016
+    },
+    "CARES": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.2233300099700897,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.20632061780781874,
+            0.240859627109576
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.22333000997008973,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.007462667754300997,
+            0.016166789074719926
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.01156530408773679,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.011565304087736789,
+      "correction": 0.22242081223314467,
+      "coverage": 0.9959289047760899,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 10071,
+      "n_unique_qid": 3357,
+      "net": 0.21090259159964253,
+      "open_em": 0.23413762287756926,
+      "open_recall": 0.2742020856215031,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.22244206203058495,
+          "sample_sd": 0.020318160687895638
+        },
+        "coverage": {
+          "macro_mean": 0.9959294292607718,
+          "sample_sd": 0.0007460807835767973
+        },
+        "net": {
+          "macro_mean": 0.21092346488464395,
+          "sample_sd": 0.021314975292622423
+        },
+        "open_em": {
+          "macro_mean": 0.23415960286172757,
+          "sample_sd": 0.01938331390724789
+        },
+        "open_recall": {
+          "macro_mean": 0.2742202041777049,
+          "sample_sd": 0.015619092322152838
+        },
+        "wrong_flip": {
+          "macro_mean": 0.011518597145941015,
+          "sample_sd": 0.0024280986898674267
+        }
+      },
+      "transitions": {
+        "00": 2532.3333333333335,
+        "01": 746.6666666666666,
+        "10": 38.666666666666664,
+        "11": 39.333333333333336
+      },
+      "wrong_flip": 0.011518220633502134
+    },
+    "CARES-gated-selected-set-Top1": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.22253240279162512,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.20541441516941847,
+            0.24024618905427705
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.22253240279162514,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.0075482726559523644,
+            0.01629390675963667
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.011665004985044865,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.011665004985044865,
+      "correction": 0.22162645218945487,
+      "coverage": 0.9959289047760899,
+      "kind": "copy",
+      "n_images": 849,
+      "n_prediction": 10071,
+      "n_unique_qid": 3357,
+      "net": 0.21000893655049152,
+      "open_em": 0.23324396782841822,
+      "open_recall": 0.2744505838359562,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.22164734450625603,
+          "sample_sd": 0.019730423837782198
+        },
+        "coverage": {
+          "macro_mean": 0.9959294292607718,
+          "sample_sd": 0.0007460807835767973
+        },
+        "net": {
+          "macro_mean": 0.21002945235485382,
+          "sample_sd": 0.020775840337813142
+        },
+        "open_em": {
+          "macro_mean": 0.23326559033193742,
+          "sample_sd": 0.018943461125227042
+        },
+        "open_recall": {
+          "macro_mean": 0.2744679222755831,
+          "sample_sd": 0.015976464356587675
+        },
+        "wrong_flip": {
+          "macro_mean": 0.011617892151402237,
+          "sample_sd": 0.0025987164958595
+        }
+      },
+      "transitions": {
+        "00": 2535.0,
+        "01": 744.0,
+        "10": 39.0,
+        "11": 39.0
+      },
+      "wrong_flip": 0.01161751563896336
+    },
+    "CRAG": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.0,
+      "coverage": 0.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 10071,
+      "n_unique_qid": 3357,
+      "net": 0.0,
+      "open_em": 0.02323503127792672,
+      "open_recall": 0.05492239089069242,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "coverage": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "open_em": {
+          "macro_mean": 0.023236137977083626,
+          "sample_sd": 0.006259754455649123
+        },
+        "open_recall": {
+          "macro_mean": 0.054927893819151925,
+          "sample_sd": 0.00675813164598723
+        },
+        "wrong_flip": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "transitions": {
+        "00": 3279.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 78.0
+      },
+      "wrong_flip": 0.0
+    },
+    "FactMM-RAG-adapted": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.13196306225796842,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.11791311444172162,
+            0.14653886868255597
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.13196306225796842,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.00720282712544964,
+            0.0153015301530153
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.011021745606196008,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.011021745606196008,
+      "correction": 0.13196306225796842,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": 0.12094131665177242,
+      "open_em": 0.14417634792969913,
+      "open_recall": 0.1796896200703434,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.13197931446338618,
+          "sample_sd": 0.0136775872779071
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.12095754411585047,
+          "sample_sd": 0.013772287748556654
+        },
+        "open_em": {
+          "macro_mean": 0.14419368209293407,
+          "sample_sd": 0.016719350986108043
+        },
+        "open_recall": {
+          "macro_mean": 0.1797012366739157,
+          "sample_sd": 0.009750791261912207
+        },
+        "wrong_flip": {
+          "macro_mean": 0.011021770347535716,
+          "sample_sd": 0.0010321342778267793
+        }
+      },
+      "transitions": {
+        "00": 2836.0,
+        "01": 443.0,
+        "10": 37.0,
+        "11": 41.0
+      },
+      "wrong_flip": 0.011021745606196008
+    },
+    "GSCo-RAD": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.09115281501340483,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.0795523246425046,
+            0.10312131763318712
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.09115281501340483,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.005996956557692377,
+            0.013631125494299694
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.009532320524277629,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.009532320524277629,
+      "correction": 0.09115281501340483,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": 0.0816204944891272,
+      "open_em": 0.10485552576705391,
+      "open_recall": 0.14248353365606165,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.09116737767079756,
+          "sample_sd": 0.01336349406989977
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.08163397518870273,
+          "sample_sd": 0.01166129976896777
+        },
+        "open_em": {
+          "macro_mean": 0.10487011316578636,
+          "sample_sd": 0.01520447078624889
+        },
+        "open_recall": {
+          "macro_mean": 0.14249833641036527,
+          "sample_sd": 0.014237285832669429
+        },
+        "wrong_flip": {
+          "macro_mean": 0.009533402482094831,
+          "sample_sd": 0.0027340175061263345
+        }
+      },
+      "transitions": {
+        "00": 2973.0,
+        "01": 306.0,
+        "10": 32.0,
+        "11": 46.0
+      },
+      "wrong_flip": 0.009532320524277629
+    },
+    "MIRA-adapted": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.09502532022639261,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.08263946687830742,
+            0.10795454545454546
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.09502532022639261,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.008310923168239488,
+            0.017210144927536232
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.012511170688114389,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.012511170688114389,
+      "correction": 0.09502532022639261,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": 0.08251414953827822,
+      "open_em": 0.10574918081620495,
+      "open_recall": 0.13290819798731274,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.09504096293842257,
+          "sample_sd": 0.01313095365891382
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.08253083233816587,
+          "sample_sd": 0.014118871545450789
+        },
+        "open_em": {
+          "macro_mean": 0.10576697031524951,
+          "sample_sd": 0.015556302840798576
+        },
+        "open_recall": {
+          "macro_mean": 0.1329214817310526,
+          "sample_sd": 0.012537120110000754
+        },
+        "wrong_flip": {
+          "macro_mean": 0.012510130600256691,
+          "sample_sd": 0.001777805040803858
+        }
+      },
+      "transitions": {
+        "00": 2960.0,
+        "01": 319.0,
+        "10": 42.0,
+        "11": 36.0
+      },
+      "wrong_flip": 0.012511170688114389
+    },
+    "MMed-RAG": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.08519511468573131,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.0737995653089956,
+            0.09708453342904916
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.08519511468573131,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.006463513676268102,
+            0.014167650531286895
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.01012809055704498,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.01012809055704498,
+      "correction": 0.08519511468573131,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 10071,
+      "n_unique_qid": 3357,
+      "net": 0.07506702412868632,
+      "open_em": 0.09830205540661305,
+      "open_recall": 0.1422192298007101,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.08520221021648237,
+          "sample_sd": 0.00840202604457313
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.07507516545683503,
+          "sample_sd": 0.007848831157247325
+        },
+        "open_em": {
+          "macro_mean": 0.09831130343391865,
+          "sample_sd": 0.01270052538390156
+        },
+        "open_recall": {
+          "macro_mean": 0.14223217103140692,
+          "sample_sd": 0.010884383342849167
+        },
+        "wrong_flip": {
+          "macro_mean": 0.010127044759647352,
+          "sample_sd": 0.002243518243573901
+        }
+      },
+      "transitions": {
+        "00": 2993.0,
+        "01": 286.0,
+        "10": 34.0,
+        "11": 44.0
+      },
+      "wrong_flip": 0.01012809055704498
+    },
+    "MOTOR": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.16651772415847482,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.14975138929511553,
+            0.18371099820159584
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.16651772415847482,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.007331378299120235,
+            0.015771913861085837
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.011319630622579685,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.011319630622579685,
+      "correction": 0.16651772415847482,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": 0.15519809353589514,
+      "open_em": 0.17843312481382187,
+      "open_recall": 0.22258194208924903,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.16652979317430205,
+          "sample_sd": 0.010182414131102569
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.15521227508149738,
+          "sample_sd": 0.013667776614995408
+        },
+        "open_em": {
+          "macro_mean": 0.17844841305858103,
+          "sample_sd": 0.012841567862411432
+        },
+        "open_recall": {
+          "macro_mean": 0.22259375409628804,
+          "sample_sd": 0.010412643611783467
+        },
+        "wrong_flip": {
+          "macro_mean": 0.011317518092804674,
+          "sample_sd": 0.005947694401404119
+        }
+      },
+      "transitions": {
+        "00": 2720.0,
+        "01": 559.0,
+        "10": 38.0,
+        "11": 40.0
+      },
+      "wrong_flip": 0.011319630622579685
+    },
+    "Naive-K3": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.16532618409294011,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.14868005367332734,
+            0.18250959288504928
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.16532618409294011,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.007578053955744165,
+            0.01607421434595358
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.01161751563896336,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.01161751563896336,
+      "correction": 0.16532618409294011,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": 0.15370866845397677,
+      "open_em": 0.1769436997319035,
+      "open_recall": 0.2202405787559286,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.16533665681656123,
+          "sample_sd": 0.009607029172146921
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.1537207203411842,
+          "sample_sd": 0.013738592001226579
+        },
+        "open_em": {
+          "macro_mean": 0.17695685831826782,
+          "sample_sd": 0.01147212079141647
+        },
+        "open_recall": {
+          "macro_mean": 0.22024840339381005,
+          "sample_sd": 0.008179852375372127
+        },
+        "wrong_flip": {
+          "macro_mean": 0.011615936475377042,
+          "sample_sd": 0.005578578260659089
+        }
+      },
+      "transitions": {
+        "00": 2724.0,
+        "01": 555.0,
+        "10": 39.0,
+        "11": 39.0
+      },
+      "wrong_flip": 0.01161751563896336
+    },
+    "RULE": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.20017873100983022,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.18112532723305216,
+            0.21992063626276143
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.20017873100983022,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.00610811366126872,
+            0.013310185185185185
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.009532320524277629,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.009532320524277629,
+      "correction": 0.20017873100983022,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 849,
+      "n_prediction": 3357,
+      "n_unique_qid": 3357,
+      "net": 0.1906464104855526,
+      "open_em": 0.21388144176347929,
+      "open_recall": 0.25587351563998256,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.2001919428852339,
+          "sample_sd": 0.012705146952635374
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.1906596052323365,
+          "sample_sd": 0.014133679222114719
+        },
+        "open_em": {
+          "macro_mean": 0.2138957432094201,
+          "sample_sd": 0.012279207944815525
+        },
+        "open_recall": {
+          "macro_mean": 0.2558855935005299,
+          "sample_sd": 0.010233777664124347
+        },
+        "wrong_flip": {
+          "macro_mean": 0.009532337652897427,
+          "sample_sd": 0.0025797851334911992
+        }
+      },
+      "transitions": {
+        "00": 2607.0,
+        "01": 672.0,
+        "10": 32.0,
+        "11": 46.0
+      },
+      "wrong_flip": 0.009532320524277629
+    },
+    "Selected-set-Top1": {
+      "base_em": 0.02323503127792672,
+      "conditional_correction": 0.2217257471949161,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.2046243182655792,
+            0.23937908496732027
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.22172574719491608,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.007515821789071269,
+            0.016229022661498862
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.011617515638963358,
+          "n_clusters": 849,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.01161751563896336,
+      "correction": 0.2217257471949161,
+      "coverage": 1.0,
+      "kind": "copy",
+      "n_images": 849,
+      "n_prediction": 10071,
+      "n_unique_qid": 3357,
+      "net": 0.21010823155595273,
+      "open_em": 0.23334326283387946,
+      "open_recall": 0.2741063611503573,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.22174646235738105,
+          "sample_sd": 0.019638190953212047
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.21012857020597883,
+          "sample_sd": 0.020701237906808626
+        },
+        "open_em": {
+          "macro_mean": 0.23336470818306243,
+          "sample_sd": 0.018826085251325488
+        },
+        "open_recall": {
+          "macro_mean": 0.27412373744476265,
+          "sample_sd": 0.016051213194313463
+        },
+        "wrong_flip": {
+          "macro_mean": 0.011617892151402237,
+          "sample_sd": 0.0025987164958595
+        }
+      },
+      "transitions": {
+        "00": 2534.6666666666665,
+        "01": 744.3333333333334,
+        "10": 39.0,
+        "11": 39.0
+      },
+      "wrong_flip": 0.01161751563896336
+    }
+  },
+  "slake": {
+    "Always-Inject": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.34315245478036177,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.3061446027576395,
+            0.3795734071712545
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.3431524547803617,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.02284510578178917,
+            0.04625199362041467
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.034108527131782945,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.034108527131782945,
+      "correction": 0.34315245478036177,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 1935,
+      "n_unique_qid": 645,
+      "net": 0.30904392764857885,
+      "open_em": 0.7198966408268733,
+      "open_recall": 0.813370862556909,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.3427901969958045,
+          "sample_sd": 0.026085096700149146
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.3085677277540939,
+          "sample_sd": 0.03362284756964379
+        },
+        "open_em": {
+          "macro_mean": 0.7195308956716323,
+          "sample_sd": 0.023528410345046186
+        },
+        "open_recall": {
+          "macro_mean": 0.8130547470738968,
+          "sample_sd": 0.022785154036066138
+        },
+        "wrong_flip": {
+          "macro_mean": 0.03422246924171058,
+          "sample_sd": 0.0075811929377259885
+        }
+      },
+      "transitions": {
+        "00": 158.66666666666666,
+        "01": 221.33333333333334,
+        "10": 22.0,
+        "11": 243.0
+      },
+      "wrong_flip": 0.034108527131782945
+    },
+    "Base": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.0,
+      "coverage": 0.0,
+      "kind": "reference",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": 0.0,
+      "open_em": 0.4108527131782946,
+      "open_recall": 0.48421557770394985,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "coverage": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "open_em": {
+          "macro_mean": 0.41096316791753845,
+          "sample_sd": 0.030150239905492607
+        },
+        "open_recall": {
+          "macro_mean": 0.4843137814275802,
+          "sample_sd": 0.025600090500052193
+        },
+        "wrong_flip": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "transitions": {
+        "00": 380.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 265.0
+      },
+      "wrong_flip": 0.0
+    },
+    "Blind": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "not_applicable",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "not_applicable",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.02945736434108527,
+      "coverage": null,
+      "kind": "image_ablation",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": -0.25116279069767444,
+      "open_em": 0.15968992248062017,
+      "open_recall": 0.2121951519625938,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.029368334920836292,
+          "sample_sd": 0.009382748268844422
+        },
+        "coverage": null,
+        "net": {
+          "macro_mean": -0.2508203664883159,
+          "sample_sd": 0.028258290719273774
+        },
+        "open_em": {
+          "macro_mean": 0.16014280142922252,
+          "sample_sd": 0.027843662637918574
+        },
+        "open_recall": {
+          "macro_mean": 0.21270496909257086,
+          "sample_sd": 0.030916938417753493
+        },
+        "wrong_flip": {
+          "macro_mean": 0.2801887014091522,
+          "sample_sd": 0.027849226209499537
+        }
+      },
+      "transitions": {
+        "00": 361.0,
+        "01": 19.0,
+        "10": 181.0,
+        "11": 84.0
+      },
+      "wrong_flip": 0.2806201550387597
+    },
+    "CARES": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.3411270983213429,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.3011011042401795,
+            0.380720166276046
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.3411270983213429,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.017562910990368493,
+            0.0388756921248232
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.02757793764988009,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.027577937649880094,
+      "correction": 0.2940568475452196,
+      "coverage": 0.862015503875969,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 1935,
+      "n_unique_qid": 645,
+      "net": 0.2702842377260982,
+      "open_em": 0.6811369509043927,
+      "open_recall": 0.7688025511668923,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.2936519571483837,
+          "sample_sd": 0.0265922976132627
+        },
+        "coverage": {
+          "macro_mean": 0.8618981836683871,
+          "sample_sd": 0.008264941930830454
+        },
+        "net": {
+          "macro_mean": 0.2697513672774805,
+          "sample_sd": 0.03396368580481493
+        },
+        "open_em": {
+          "macro_mean": 0.680714535195019,
+          "sample_sd": 0.028852540313734385
+        },
+        "open_recall": {
+          "macro_mean": 0.7683723014904679,
+          "sample_sd": 0.02866855453966973
+        },
+        "wrong_flip": {
+          "macro_mean": 0.023900589870903228,
+          "sample_sd": 0.0075916002062550855
+        }
+      },
+      "transitions": {
+        "00": 190.33333333333334,
+        "01": 189.66666666666666,
+        "10": 15.333333333333332,
+        "11": 249.66666666666666
+      },
+      "wrong_flip": 0.023772609819121444
+    },
+    "CARES-gated-selected-set-Top1": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.354916067146283,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.3130776401708248,
+            0.3957864396491755
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.35491606714628293,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.02555881392691402,
+            0.05430140329469185
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.038968824940047955,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.038968824940047955,
+      "correction": 0.3059431524547804,
+      "coverage": 0.862015503875969,
+      "kind": "copy",
+      "n_images": 96,
+      "n_prediction": 1935,
+      "n_unique_qid": 645,
+      "net": 0.2723514211886305,
+      "open_em": 0.6832041343669251,
+      "open_recall": 0.77614556416882,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.30581448970673825,
+          "sample_sd": 0.01991801376905329
+        },
+        "coverage": {
+          "macro_mean": 0.8618981836683871,
+          "sample_sd": 0.008264941930830454
+        },
+        "net": {
+          "macro_mean": 0.2722659093192353,
+          "sample_sd": 0.026114510327249752
+        },
+        "open_em": {
+          "macro_mean": 0.6832290772367738,
+          "sample_sd": 0.0040870070462579264
+        },
+        "open_recall": {
+          "macro_mean": 0.7759217656140569,
+          "sample_sd": 0.015008212823830337
+        },
+        "wrong_flip": {
+          "macro_mean": 0.03354858038750287,
+          "sample_sd": 0.007592421370943269
+        }
+      },
+      "transitions": {
+        "00": 182.66666666666666,
+        "01": 197.33333333333334,
+        "10": 21.666666666666664,
+        "11": 243.33333333333334
+      },
+      "wrong_flip": 0.033591731266149866
+    },
+    "CRAG": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.0,
+      "coverage": 0.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 1935,
+      "n_unique_qid": 645,
+      "net": 0.0,
+      "open_em": 0.4108527131782946,
+      "open_recall": 0.48421557770394985,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "coverage": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "open_em": {
+          "macro_mean": 0.41096316791753845,
+          "sample_sd": 0.030150239905492607
+        },
+        "open_recall": {
+          "macro_mean": 0.4843137814275802,
+          "sample_sd": 0.025600090500052193
+        },
+        "wrong_flip": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "transitions": {
+        "00": 380.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 265.0
+      },
+      "wrong_flip": 0.0
+    },
+    "FactMM-RAG-adapted": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.2868217054263566,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.25108181255799567,
+            0.3234335625680793
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.2868217054263566,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.05652156849361818,
+            0.099851023413889
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.07751937984496124,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.07751937984496124,
+      "correction": 0.2868217054263566,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": 0.20930232558139536,
+      "open_em": 0.6201550387596899,
+      "open_recall": 0.706176941060662,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.2869519339008069,
+          "sample_sd": 0.050960539912783875
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.20940466289559198,
+          "sample_sd": 0.05342145838602281
+        },
+        "open_em": {
+          "macro_mean": 0.6203678308131305,
+          "sample_sd": 0.026649542967264638
+        },
+        "open_recall": {
+          "macro_mean": 0.7064328984782401,
+          "sample_sd": 0.02310265668562135
+        },
+        "wrong_flip": {
+          "macro_mean": 0.07754727100521493,
+          "sample_sd": 0.003139895305008565
+        }
+      },
+      "transitions": {
+        "00": 195.0,
+        "01": 185.0,
+        "10": 50.0,
+        "11": 215.0
+      },
+      "wrong_flip": 0.07751937984496124
+    },
+    "GSCo-RAD": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.07286821705426356,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.05443234836702955,
+            0.09193548387096774
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.07286821705426356,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.07219621634731992,
+            0.11213517665130568
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.09147286821705426,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.09147286821705426,
+      "correction": 0.07286821705426356,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": -0.018604651162790697,
+      "open_em": 0.3922480620155039,
+      "open_recall": 0.4645293466223699,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.07298304895885985,
+          "sample_sd": 0.017208167838288824
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.018523910882349583,
+          "sample_sd": 0.013979019566455574
+        },
+        "open_em": {
+          "macro_mean": 0.39243925703518884,
+          "sample_sd": 0.044051903629034675
+        },
+        "open_recall": {
+          "macro_mean": 0.46477674662803853,
+          "sample_sd": 0.030059070742087
+        },
+        "wrong_flip": {
+          "macro_mean": 0.09150695984120942,
+          "sample_sd": 0.0033428066022651746
+        }
+      },
+      "transitions": {
+        "00": 333.0,
+        "01": 47.0,
+        "10": 59.0,
+        "11": 206.0
+      },
+      "wrong_flip": 0.09147286821705426
+    },
+    "MIRA-adapted": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.12248062015503876,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.09630788894833839,
+            0.15047059987217334
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.12248062015503876,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.08210093281626664,
+            0.12985123085869352
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.10542635658914729,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.10542635658914729,
+      "correction": 0.12248062015503876,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": 0.017054263565891473,
+      "open_em": 0.42790697674418604,
+      "open_recall": 0.4935689676387351,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.1221959092767229,
+          "sample_sd": 0.019378073610218895
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.016857603333689093,
+          "sample_sd": 0.01939029190157579
+        },
+        "open_em": {
+          "macro_mean": 0.4278207712512276,
+          "sample_sd": 0.014649263768551293
+        },
+        "open_recall": {
+          "macro_mean": 0.49353933654831583,
+          "sample_sd": 0.012057940457881137
+        },
+        "wrong_flip": {
+          "macro_mean": 0.10533830594303382,
+          "sample_sd": 0.007512268546278329
+        }
+      },
+      "transitions": {
+        "00": 301.0,
+        "01": 79.0,
+        "10": 68.0,
+        "11": 197.0
+      },
+      "wrong_flip": 0.10542635658914729
+    },
+    "MMed-RAG": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.24599483204134365,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.20917027502153213,
+            0.28370956460919733
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.24599483204134365,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.024232633279483037,
+            0.05033626739704636
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.036692506459948315,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.03669250645994832,
+      "correction": 0.24599483204134365,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 1935,
+      "n_unique_qid": 645,
+      "net": 0.20930232558139536,
+      "open_em": 0.6201550387596899,
+      "open_recall": 0.6845650301464254,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.24523300493613853,
+          "sample_sd": 0.04424376809958333
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.2084277052941154,
+          "sample_sd": 0.051546516613748455
+        },
+        "open_em": {
+          "macro_mean": 0.6193908732116539,
+          "sample_sd": 0.05898004321797229
+        },
+        "open_recall": {
+          "macro_mean": 0.6837833035069872,
+          "sample_sd": 0.05104282551598222
+        },
+        "wrong_flip": {
+          "macro_mean": 0.036805299642023115,
+          "sample_sd": 0.009079991287617677
+        }
+      },
+      "transitions": {
+        "00": 221.33333333333334,
+        "01": 158.66666666666666,
+        "10": 23.666666666666668,
+        "11": 241.33333333333334
+      },
+      "wrong_flip": 0.03669250645994832
+    },
+    "MOTOR": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.09612403100775194,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.0736,
+            0.12
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.09612403100775194,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.06705405062240259,
+            0.10407311189460006
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.08527131782945736,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.08527131782945736,
+      "correction": 0.09612403100775194,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": 0.010852713178294573,
+      "open_em": 0.42170542635658914,
+      "open_recall": 0.4886889381075427,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.09585416721205615,
+          "sample_sd": 0.019663445640761643
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.010923429999845614,
+          "sample_sd": 0.0073682493081474575
+        },
+        "open_em": {
+          "macro_mean": 0.42188659791738403,
+          "sample_sd": 0.037103330447829784
+        },
+        "open_recall": {
+          "macro_mean": 0.4889347412954052,
+          "sample_sd": 0.03463813048719152
+        },
+        "wrong_flip": {
+          "macro_mean": 0.08493073721221055,
+          "sample_sd": 0.020563664935503666
+        }
+      },
+      "transitions": {
+        "00": 318.0,
+        "01": 62.0,
+        "10": 55.0,
+        "11": 210.0
+      },
+      "wrong_flip": 0.08527131782945736
+    },
+    "Naive-K3": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.09457364341085271,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.07165109034267912,
+            0.1189358372456964
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.09457364341085271,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.06814580031695722,
+            0.10950080515297907
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.08837209302325581,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.08837209302325581,
+      "correction": 0.09457364341085271,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": 0.006201550387596899,
+      "open_em": 0.4170542635658915,
+      "open_recall": 0.48594992001968745,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.09434587158611348,
+          "sample_sd": 0.017171650831245586
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.00634920634920635,
+          "sample_sd": 0.010997147984564302
+        },
+        "open_em": {
+          "macro_mean": 0.4173123742667448,
+          "sample_sd": 0.039329067709154425
+        },
+        "open_recall": {
+          "macro_mean": 0.48619446953369305,
+          "sample_sd": 0.0412314607929845
+        },
+        "wrong_flip": {
+          "macro_mean": 0.08799666523690712,
+          "sample_sd": 0.022124897009527637
+        }
+      },
+      "transitions": {
+        "00": 319.0,
+        "01": 61.0,
+        "10": 57.0,
+        "11": 208.0
+      },
+      "wrong_flip": 0.08837209302325581
+    },
+    "RULE": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.13178294573643412,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.10567627760252365,
+            0.15946896840409686
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.13178294573643412,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.06037151702786378,
+            0.09891808346213292
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.07906976744186046,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.07906976744186046,
+      "correction": 0.13178294573643412,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 96,
+      "n_prediction": 645,
+      "n_unique_qid": 645,
+      "net": 0.05271317829457364,
+      "open_em": 0.4635658914728682,
+      "open_recall": 0.5419189122677495,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.13150236850071925,
+          "sample_sd": 0.019173017005286255
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.052585146208015916,
+          "sample_sd": 0.008536068268313816
+        },
+        "open_em": {
+          "macro_mean": 0.46354831412555436,
+          "sample_sd": 0.02525709839513122
+        },
+        "open_recall": {
+          "macro_mean": 0.5418177205115345,
+          "sample_sd": 0.02527850875730892
+        },
+        "wrong_flip": {
+          "macro_mean": 0.07891722229270333,
+          "sample_sd": 0.010650006434207748
+        }
+      },
+      "transitions": {
+        "00": 295.0,
+        "01": 85.0,
+        "10": 51.0,
+        "11": 214.0
+      },
+      "wrong_flip": 0.07906976744186046
+    },
+    "Selected-set-Top1": {
+      "base_em": 0.4108527131782946,
+      "conditional_correction": 0.35348837209302325,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.31469971027722105,
+            0.3906330013721689
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.35348837209302325,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.03043912175648703,
+            0.05875896767062336
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.04392764857881137,
+          "n_clusters": 96,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.04392764857881137,
+      "correction": 0.35348837209302325,
+      "coverage": 1.0,
+      "kind": "copy",
+      "n_images": 96,
+      "n_prediction": 1935,
+      "n_unique_qid": 645,
+      "net": 0.3095607235142119,
+      "open_em": 0.7204134366925065,
+      "open_recall": 0.8179805996472662,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.35335887210543615,
+          "sample_sd": 0.021824686186043038
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.30948841234712593,
+          "sample_sd": 0.030050984727034862
+        },
+        "open_em": {
+          "macro_mean": 0.7204515802646644,
+          "sample_sd": 0.0022288606245891283
+        },
+        "open_recall": {
+          "macro_mean": 0.8178566781417859,
+          "sample_sd": 0.011916919181167619
+        },
+        "wrong_flip": {
+          "macro_mean": 0.04387045975831022,
+          "sample_sd": 0.009837001671195241
+        }
+      },
+      "transitions": {
+        "00": 152.0,
+        "01": 228.0,
+        "10": 28.333333333333332,
+        "11": 236.66666666666666
+      },
+      "wrong_flip": 0.04392764857881137
+    }
+  },
+  "vqarad": {
+    "Always-Inject": {
+      "base_em": 0.25,
+      "conditional_correction": 0.07166666666666666,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.03804347826086957,
+            0.11000041050903116
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.07166666666666666,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.03499976979742172,
+            0.09870699988013891
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.065,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.065,
+      "correction": 0.07166666666666666,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 600,
+      "n_unique_qid": 200,
+      "net": 0.006666666666666666,
+      "open_em": 0.25666666666666665,
+      "open_recall": 0.3643333333333333,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.07198472194082378,
+          "sample_sd": 0.0217646561372639
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.0074142860358839295,
+          "sample_sd": 0.05031190887018063
+        },
+        "open_em": {
+          "macro_mean": 0.2576754237860472,
+          "sample_sd": 0.07302473803761876
+        },
+        "open_recall": {
+          "macro_mean": 0.3653109953000208,
+          "sample_sd": 0.06710525220454767
+        },
+        "wrong_flip": {
+          "macro_mean": 0.06457043590493985,
+          "sample_sd": 0.028620057227806736
+        }
+      },
+      "transitions": {
+        "00": 135.66666666666666,
+        "01": 14.333333333333332,
+        "10": 13.0,
+        "11": 37.0
+      },
+      "wrong_flip": 0.065
+    },
+    "Base": {
+      "base_em": 0.25,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "zero_coverage",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 20000
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.0,
+      "coverage": 0.0,
+      "kind": "reference",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": 0.0,
+      "open_em": 0.25,
+      "open_recall": 0.36883333333333335,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "coverage": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        },
+        "open_em": {
+          "macro_mean": 0.2502611377501632,
+          "sample_sd": 0.025942787885204165
+        },
+        "open_recall": {
+          "macro_mean": 0.3684919107329116,
+          "sample_sd": 0.026879187151501407
+        },
+        "wrong_flip": {
+          "macro_mean": 0.0,
+          "sample_sd": 0.0
+        }
+      },
+      "transitions": {
+        "00": 150.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 50.0
+      },
+      "wrong_flip": 0.0
+    },
+    "Blind": {
+      "base_em": 0.25,
+      "conditional_correction": null,
+      "conditional_injection_intervals": {
+        "correction": {
+          "ci95": null,
+          "estimate": null,
+          "status": "not_applicable",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "ci95": null,
+          "estimate": null,
+          "status": "not_applicable",
+          "valid_replicates": 0,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": null,
+      "correction": 0.015,
+      "coverage": null,
+      "kind": "image_ablation",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": -0.15,
+      "open_em": 0.1,
+      "open_recall": 0.17051984126984127,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.01485220954053263,
+          "sample_sd": 0.01492591109223494
+        },
+        "coverage": null,
+        "net": {
+          "macro_mean": -0.1502859008126787,
+          "sample_sd": 0.04128362722316959
+        },
+        "open_em": {
+          "macro_mean": 0.09997523693748452,
+          "sample_sd": 0.05633383406409715
+        },
+        "open_recall": {
+          "macro_mean": 0.16992392415570642,
+          "sample_sd": 0.05514901844246023
+        },
+        "wrong_flip": {
+          "macro_mean": 0.16513811035321133,
+          "sample_sd": 0.026991017902464404
+        }
+      },
+      "transitions": {
+        "00": 147.0,
+        "01": 3.0,
+        "10": 33.0,
+        "11": 17.0
+      },
+      "wrong_flip": 0.165
+    },
+    "CARES": {
+      "base_em": 0.25,
+      "conditional_correction": 0.14814814814814814,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.0677934242385625,
+            0.23972602739726026
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.14814814814814814,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.01123283395755306,
+            0.12213740458015267
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.059259259259259255,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.059259259259259255,
+      "correction": 0.03333333333333333,
+      "coverage": 0.225,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 600,
+      "n_unique_qid": 200,
+      "net": 0.02,
+      "open_em": 0.27,
+      "open_recall": 0.3758888888888889,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.03335171803126149,
+          "sample_sd": 0.010377033108841284
+        },
+        "coverage": {
+          "macro_mean": 0.2251104957865274,
+          "sample_sd": 0.03553771751781531
+        },
+        "net": {
+          "macro_mean": 0.02002919039793491,
+          "sample_sd": 0.017907113266010855
+        },
+        "open_em": {
+          "macro_mean": 0.2702903281480981,
+          "sample_sd": 0.041879555497493004
+        },
+        "open_recall": {
+          "macro_mean": 0.37580012831768755,
+          "sample_sd": 0.028787442664417604
+        },
+        "wrong_flip": {
+          "macro_mean": 0.01332252763332658,
+          "sample_sd": 0.007531153231184005
+        }
+      },
+      "transitions": {
+        "00": 143.33333333333334,
+        "01": 6.666666666666666,
+        "10": 2.6666666666666665,
+        "11": 47.333333333333336
+      },
+      "wrong_flip": 0.013333333333333332
+    },
+    "CARES-gated-selected-set-Top1": {
+      "base_em": 0.25,
+      "conditional_correction": 0.07407407407407407,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.016666666666666663,
+            0.1489394740319807
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.07407407407407407,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.07142857142857142,
+            0.25185185185185177
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.15555555555555556,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.15555555555555556,
+      "correction": 0.016666666666666666,
+      "coverage": 0.225,
+      "kind": "copy",
+      "n_images": 120,
+      "n_prediction": 600,
+      "n_unique_qid": 200,
+      "net": -0.018333333333333333,
+      "open_em": 0.2316666666666667,
+      "open_recall": 0.3526732804232804,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.01668805294793003,
+          "sample_sd": 0.007619924524530026
+        },
+        "coverage": {
+          "macro_mean": 0.2251104957865274,
+          "sample_sd": 0.03553771751781531
+        },
+        "net": {
+          "macro_mean": -0.01840195703233456,
+          "sample_sd": 0.02025652067807255
+        },
+        "open_em": {
+          "macro_mean": 0.23185918071782866,
+          "sample_sd": 0.04123848945091878
+        },
+        "open_recall": {
+          "macro_mean": 0.35222155163038976,
+          "sample_sd": 0.033784334454941174
+        },
+        "wrong_flip": {
+          "macro_mean": 0.03509000998026459,
+          "sample_sd": 0.013604245013432647
+        }
+      },
+      "transitions": {
+        "00": 146.66666666666666,
+        "01": 3.333333333333333,
+        "10": 7.0,
+        "11": 43.0
+      },
+      "wrong_flip": 0.035
+    },
+    "CRAG": {
+      "base_em": 0.25,
+      "conditional_correction": 0.03296703296703297,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.0106951871657754,
+            0.06134969325153374
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.03296703296703297,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.0223463687150838,
+            0.09230978260869548
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.054945054945054944,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.054945054945054944,
+      "correction": 0.03,
+      "coverage": 0.91,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 600,
+      "n_unique_qid": 200,
+      "net": -0.02,
+      "open_em": 0.23,
+      "open_recall": 0.32138888888888884,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.030316742081447967,
+          "sample_sd": 0.030779210518918316
+        },
+        "coverage": {
+          "macro_mean": 0.9108732356317958,
+          "sample_sd": 0.058145963896517196
+        },
+        "net": {
+          "macro_mean": -0.01944125526215078,
+          "sample_sd": 0.07717467749539414
+        },
+        "open_em": {
+          "macro_mean": 0.23081988248801244,
+          "sample_sd": 0.07230162396143597
+        },
+        "open_recall": {
+          "macro_mean": 0.32202875766967076,
+          "sample_sd": 0.05244097838861354
+        },
+        "wrong_flip": {
+          "macro_mean": 0.04975799734359875,
+          "sample_sd": 0.047904774247759456
+        }
+      },
+      "transitions": {
+        "00": 144.0,
+        "01": 6.0,
+        "10": 10.0,
+        "11": 40.0
+      },
+      "wrong_flip": 0.05
+    },
+    "FactMM-RAG-adapted": {
+      "base_em": 0.25,
+      "conditional_correction": 0.025,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.00510204081632653,
+            0.04891304347826087
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.025,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.08040201005025126,
+            0.18461956521739095
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.13,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.13,
+      "correction": 0.025,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": -0.105,
+      "open_em": 0.145,
+      "open_recall": 0.21233333333333335,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.024809211859255758,
+          "sample_sd": 0.01672317189569739
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.10541635712838522,
+          "sample_sd": 0.028625540917749662
+        },
+        "open_em": {
+          "macro_mean": 0.144844780621778,
+          "sample_sd": 0.030030089183002522
+        },
+        "open_recall": {
+          "macro_mean": 0.21208011601119592,
+          "sample_sd": 0.02303352121481578
+        },
+        "wrong_flip": {
+          "macro_mean": 0.13022556898764098,
+          "sample_sd": 0.024752929458953
+        }
+      },
+      "transitions": {
+        "00": 145.0,
+        "01": 5.0,
+        "10": 26.0,
+        "11": 24.0
+      },
+      "wrong_flip": 0.13
+    },
+    "GSCo-RAD": {
+      "base_em": 0.25,
+      "conditional_correction": 0.025,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.004784688995215311,
+            0.054187192118226604
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.025,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.02030456852791878,
+            0.0845771144278607
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.05,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.05,
+      "correction": 0.025,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": -0.025,
+      "open_em": 0.225,
+      "open_recall": 0.30491666666666667,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.02518853695324284,
+          "sample_sd": 0.02336495491513355
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.024569460390355912,
+          "sample_sd": 0.07089196642518099
+        },
+        "open_em": {
+          "macro_mean": 0.2256916773598073,
+          "sample_sd": 0.06421656792075581
+        },
+        "open_recall": {
+          "macro_mean": 0.30545083781694843,
+          "sample_sd": 0.04775405943516752
+        },
+        "wrong_flip": {
+          "macro_mean": 0.04975799734359875,
+          "sample_sd": 0.047904774247759456
+        }
+      },
+      "transitions": {
+        "00": 145.0,
+        "01": 5.0,
+        "10": 10.0,
+        "11": 40.0
+      },
+      "wrong_flip": 0.05
+    },
+    "MIRA-adapted": {
+      "base_em": 0.25,
+      "conditional_correction": 0.03,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.00966183574879227,
+            0.05583756345177665
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.03,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.06880733944954129,
+            0.15706993268511577
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.11,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.11,
+      "correction": 0.03,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": -0.08,
+      "open_em": 0.17,
+      "open_recall": 0.2345833333333333,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.03001058058125661,
+          "sample_sd": 0.0006927039655573471
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.07976857792485537,
+          "sample_sd": 0.04767292142244835
+        },
+        "open_em": {
+          "macro_mean": 0.17049255982530787,
+          "sample_sd": 0.04122694243657727
+        },
+        "open_recall": {
+          "macro_mean": 0.23502080472449216,
+          "sample_sd": 0.036164458702341334
+        },
+        "wrong_flip": {
+          "macro_mean": 0.10977915850611197,
+          "sample_sd": 0.04745004905941477
+        }
+      },
+      "transitions": {
+        "00": 144.0,
+        "01": 6.0,
+        "10": 22.0,
+        "11": 28.0
+      },
+      "wrong_flip": 0.11
+    },
+    "MMed-RAG": {
+      "base_em": 0.25,
+      "conditional_correction": 0.03,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.00980392156862745,
+            0.05583756345177665
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.03,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.03626943005181347,
+            0.107981220657277
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.07,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.07,
+      "correction": 0.03,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 600,
+      "n_unique_qid": 200,
+      "net": -0.04,
+      "open_em": 0.21,
+      "open_recall": 0.2993888888888889,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.030316742081447967,
+          "sample_sd": 0.030779210518918316
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.03912226199320141,
+          "sample_sd": 0.08289138372333192
+        },
+        "open_em": {
+          "macro_mean": 0.2111388757569618,
+          "sample_sd": 0.08471784486541281
+        },
+        "open_recall": {
+          "macro_mean": 0.30017863798153527,
+          "sample_sd": 0.07018602605122855
+        },
+        "wrong_flip": {
+          "macro_mean": 0.06943900407464938,
+          "sample_sd": 0.05212968333440296
+        }
+      },
+      "transitions": {
+        "00": 144.0,
+        "01": 6.0,
+        "10": 14.0,
+        "11": 36.0
+      },
+      "wrong_flip": 0.07
+    },
+    "MOTOR": {
+      "base_em": 0.25,
+      "conditional_correction": 0.045,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.015706806282722512,
+            0.07936507936507936
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.045,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.04,
+            0.1139931572426219
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.075,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.075,
+      "correction": 0.045,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": -0.03,
+      "open_em": 0.22,
+      "open_recall": 0.3081388888888889,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.04547511312217195,
+          "sample_sd": 0.046168815778377476
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.028939015330586886,
+          "sample_sd": 0.10562651102026743
+        },
+        "open_em": {
+          "macro_mean": 0.22132212241957636,
+          "sample_sd": 0.10535254654378667
+        },
+        "open_recall": {
+          "macro_mean": 0.30955389593010313,
+          "sample_sd": 0.10097218069951108
+        },
+        "wrong_flip": {
+          "macro_mean": 0.07441412845275884,
+          "sample_sd": 0.05947680667267925
+        }
+      },
+      "transitions": {
+        "00": 141.0,
+        "01": 9.0,
+        "10": 15.0,
+        "11": 35.0
+      },
+      "wrong_flip": 0.075
+    },
+    "Naive-K3": {
+      "base_em": 0.25,
+      "conditional_correction": 0.045,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.015706806282722512,
+            0.07936507936507936
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.045,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.03608247422680412,
+            0.10824742268041238
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.07,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.07,
+      "correction": 0.045,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": -0.025,
+      "open_em": 0.225,
+      "open_recall": 0.3131388888888889,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.04547511312217195,
+          "sample_sd": 0.046168815778377476
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.02396389095247743,
+          "sample_sd": 0.09827634583767518
+        },
+        "open_em": {
+          "macro_mean": 0.22629724679768579,
+          "sample_sd": 0.09937303587890639
+        },
+        "open_recall": {
+          "macro_mean": 0.31452902030821256,
+          "sample_sd": 0.09637402793243481
+        },
+        "wrong_flip": {
+          "macro_mean": 0.06943900407464938,
+          "sample_sd": 0.05212968333440296
+        }
+      },
+      "transitions": {
+        "00": 141.0,
+        "01": 9.0,
+        "10": 14.0,
+        "11": 36.0
+      },
+      "wrong_flip": 0.07
+    },
+    "RULE": {
+      "base_em": 0.25,
+      "conditional_correction": 0.05,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.02030456852791878,
+            0.08542713567839195
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.05,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.031746031746031744,
+            0.1024390243902439
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.065,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.065,
+      "correction": 0.05,
+      "coverage": 1.0,
+      "kind": "exemplar_injector",
+      "n_images": 120,
+      "n_prediction": 200,
+      "n_unique_qid": 200,
+      "net": -0.015,
+      "open_em": 0.235,
+      "open_recall": 0.32855555555555555,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.0504502375002814,
+          "sample_sd": 0.03907789792755651
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.013940478602462796,
+          "sample_sd": 0.08015511460380001
+        },
+        "open_em": {
+          "macro_mean": 0.23632065914770042,
+          "sample_sd": 0.08889123323047865
+        },
+        "open_recall": {
+          "macro_mean": 0.32980520349484355,
+          "sample_sd": 0.08181348915541273
+        },
+        "wrong_flip": {
+          "macro_mean": 0.0643907161027442,
+          "sample_sd": 0.04244563601272296
+        }
+      },
+      "transitions": {
+        "00": 140.0,
+        "01": 10.0,
+        "10": 13.0,
+        "11": 37.0
+      },
+      "wrong_flip": 0.065
+    },
+    "Selected-set-Top1": {
+      "base_em": 0.25,
+      "conditional_correction": 0.028333333333333332,
+      "conditional_injection_intervals": {
+        "correction": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.010362694300518135,
+            0.05031528432914039
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.028333333333333332,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        },
+        "wrong_flip": {
+          "bootstrap_replicates": 20000,
+          "ci95": [
+            0.12134827538053344,
+            0.24315619967793883
+          ],
+          "ci_semantics": "descriptive ratio-of-sums image-cluster percentile CI; zero-denominator draws excluded and counted; outside comparative Holm family",
+          "estimate": 0.18,
+          "n_clusters": 120,
+          "status": "valid",
+          "valid_replicates": 20000,
+          "zero_denominator_replicates": 0
+        }
+      },
+      "conditional_wrong_flip": 0.18,
+      "correction": 0.028333333333333332,
+      "coverage": 1.0,
+      "kind": "copy",
+      "n_images": 120,
+      "n_prediction": 600,
+      "n_unique_qid": 200,
+      "net": -0.15166666666666667,
+      "open_em": 0.09833333333333334,
+      "open_recall": 0.20632142857142857,
+      "reporting_fold_descriptive": {
+        "correction": {
+          "macro_mean": 0.02855181108034488,
+          "sample_sd": 0.016529422526070498
+        },
+        "coverage": {
+          "macro_mean": 1.0,
+          "sample_sd": 0.0
+        },
+        "net": {
+          "macro_mean": -0.15145839430299482,
+          "sample_sd": 0.016117402241311266
+        },
+        "open_em": {
+          "macro_mean": 0.09880274344716838,
+          "sample_sd": 0.032612252739657
+        },
+        "open_recall": {
+          "macro_mean": 0.20626287509518415,
+          "sample_sd": 0.015021753280956021
+        },
+        "wrong_flip": {
+          "macro_mean": 0.18001020538333976,
+          "sample_sd": 0.01689360404249445
+        }
+      },
+      "transitions": {
+        "00": 144.33333333333334,
+        "01": 5.666666666666666,
+        "10": 36.0,
+        "11": 14.0
+      },
+      "wrong_flip": 0.18
+    }
+  }
+}

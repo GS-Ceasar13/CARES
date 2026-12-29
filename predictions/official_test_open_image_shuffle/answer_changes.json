@@ -1,0 +1,38 @@
+{
+  "pathvqa": {
+    "Base": {
+      "interpretation": "descriptive response sensitivity, not necessarily loss of correctness",
+      "normalized_answer_change_rate": 0.8400357462019661,
+      "raw_answer_change_rate": 0.880548108430146
+    },
+    "CARES": {
+      "interpretation": "descriptive response sensitivity, not necessarily loss of correctness",
+      "normalized_answer_change_rate": 0.13186376725250717,
+      "raw_answer_change_rate": 0.22391023731506304
+    }
+  },
+  "slake": {
+    "Base": {
+      "interpretation": "descriptive response sensitivity, not necessarily loss of correctness",
+      "normalized_answer_change_rate": 0.5968992248062015,
+      "raw_answer_change_rate": 0.6031007751937985
+    },
+    "CARES": {
+      "interpretation": "descriptive response sensitivity, not necessarily loss of correctness",
+      "normalized_answer_change_rate": 0.4010335917312662,
+      "raw_answer_change_rate": 0.40310077519379844
+    }
+  },
+  "vqarad": {
+    "Base": {
+      "interpretation": "descriptive response sensitivity, not necessarily loss of correctness",
+      "normalized_answer_change_rate": 0.615,
+      "raw_answer_change_rate": 0.67
+    },
+    "CARES": {
+      "interpretation": "descriptive response sensitivity, not necessarily loss of correctness",
+      "normalized_answer_change_rate": 0.575,
+      "raw_answer_change_rate": 0.625
+    }
+  }
+}

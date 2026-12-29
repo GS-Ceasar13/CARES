@@ -1,0 +1,25 @@
+{
+  "description": "Original V3/V5 frozen 9-fold gate policies and checkpoint SHA-256 prefixes (Supplementary Table S18).",
+  "primary_vlm": {
+    "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "hub_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "dtype": "bfloat16",
+    "decoding": "greedy",
+    "max_new_tokens": 24
+  },
+  "pathvqa_span_router": {
+    "path": "weights/v5_frozen_9fold/router/train_router_manifest.json",
+    "sha256_prefix": "ff5e6e0b4caf"
+  },
+  "policies": [
+    {"dataset": "vqarad", "fold": 0, "risk_seed": 20260718, "gain_pos_weight": 5.947674, "risk_pos_weight": 6.759740, "lambda": 2, "tau": 0.283473074, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/vqarad/fold0.pt", "risk_sha256_prefix": "87e7972a3c75", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/vqarad/fold0.pt", "align_sha256_prefix": "f9ae34c9ff9f"},
+    {"dataset": "vqarad", "fold": 1, "risk_seed": 20260719, "gain_pos_weight": 6.468750, "risk_pos_weight": 6.331288, "lambda": 1, "tau": 0.083076119, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/vqarad/fold1.pt", "risk_sha256_prefix": "41038d944dbc", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/vqarad/fold1.pt", "align_sha256_prefix": "ef6849510054"},
+    {"dataset": "vqarad", "fold": 2, "risk_seed": 20260720, "gain_pos_weight": 5.795455, "risk_pos_weight": 5.994152, "lambda": 2, "tau": -0.274599195, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/vqarad/fold2.pt", "risk_sha256_prefix": "1b93fff54d93", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/vqarad/fold2.pt", "align_sha256_prefix": "dc038a983063"},
+    {"dataset": "slake", "fold": 0, "risk_seed": 20260718, "gain_pos_weight": 2.315470, "risk_pos_weight": 13.972603, "lambda": 1, "tau": -0.196327507, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/slake/fold0.pt", "risk_sha256_prefix": "878fe70d72eb", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/slake/fold0.pt", "align_sha256_prefix": "2d860056ebbe"},
+    {"dataset": "slake", "fold": 1, "risk_seed": 20260719, "gain_pos_weight": 2.269192, "risk_pos_weight": 16.257895, "lambda": 2, "tau": -0.347710311, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/slake/fold1.pt", "risk_sha256_prefix": "ce713b935024", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/slake/fold1.pt", "align_sha256_prefix": "11f52fdd8e00"},
+    {"dataset": "slake", "fold": 2, "risk_seed": 20260720, "gain_pos_weight": 2.409563, "risk_pos_weight": 14.545024, "lambda": 1, "tau": -0.147865891, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/slake/fold2.pt", "risk_sha256_prefix": "71e62381b724", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/slake/fold2.pt", "align_sha256_prefix": "f83de1bc57a3"},
+    {"dataset": "pathvqa", "fold": 0, "risk_seed": 20260718, "gain_pos_weight": 2.537257, "risk_pos_weight": 14.288215, "lambda": 1, "tau": -0.546665460, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/pathvqa/fold0.pt", "risk_sha256_prefix": "77f95f744625", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/pathvqa/fold0.pt", "align_sha256_prefix": "e1b23162fe8e"},
+    {"dataset": "pathvqa", "fold": 1, "risk_seed": 20260719, "gain_pos_weight": 2.510986, "risk_pos_weight": 14.844014, "lambda": 4, "tau": -2.703940749, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/pathvqa/fold1.pt", "risk_sha256_prefix": "fef1f7cd7955", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/pathvqa/fold1.pt", "align_sha256_prefix": "e2a32ca4c2a3"},
+    {"dataset": "pathvqa", "fold": 2, "risk_seed": 20260720, "gain_pos_weight": 2.408689, "risk_pos_weight": 14.524881, "lambda": 4, "tau": -3.221740931, "risk_ckpt": "weights/v5_frozen_9fold/risk_gates/pathvqa/fold2.pt", "risk_sha256_prefix": "c90cb4771cbb", "align_ckpt": "weights/v5_frozen_9fold/alignment_heads/pathvqa/fold2.pt", "align_sha256_prefix": "1d1351aeef17"}
+  ]
+}

@@ -1,0 +1,24 @@
+# Never commit raw medical datasets or image binaries
+data/
+raw_images/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.gif
+*.webp
+*.dcm
+*.nii
+*.nii.gz
+
+# Python / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
